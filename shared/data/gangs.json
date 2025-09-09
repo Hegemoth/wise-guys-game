@@ -1,0 +1,50 @@
+{
+  "capone": {
+    "name": "Ekipa Capone",
+    "orders": 4,
+    "clout": 4,
+    "madeMen": 3,
+    "associates": 2,
+    "assets": {
+      "cash": 6,
+      "guns": 1,
+      "booze": 4
+    }
+  },
+  "sheldon": {
+    "name": "Gang Sheldona",
+    "orders": 4,
+    "clout": 1,
+    "madeMen": 2,
+    "associates": 3,
+    "assets": {
+      "cash": 2,
+      "guns": 2,
+      "booze": 4
+    }
+  },
+  "obrien": {
+    "name": "Gang O'Briena",
+    "orders": 2,
+    "clout": 3,
+    "madeMen": 3,
+    "associates": 3,
+    "assets": {
+      "cash": 4,
+      "guns": 2,
+      "booze": 3
+    }
+  },
+  "maranzano": {
+    "name": "Rodzina Maranzano",
+    "orders": 3,
+    "clout": 1,
+    "madeMen": 3,
+    "associates": 2,
+    "assets": {
+      "cash": 3,
+      "guns": 3,
+      "booze": 4
+    }
+  }
+}
